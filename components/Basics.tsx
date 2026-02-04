@@ -36,7 +36,7 @@ const Basics: React.FC = () => {
               <div className="w-2 h-2 mt-2 bg-blue-500 rounded-full mr-3"></div>
               <div>
                 <span className="text-white font-medium">Intrinsic Value</span>
-                <p className="text-sm text-slate-400">The immediate profit if exercised now. (e.g., Stock at 110, Call Strike 100 -> Intrinsic is 10).</p>
+                <p className="text-sm text-slate-400">The immediate profit if exercised now. (e.g., Stock at 110, Call Strike 100 → Intrinsic is 10).</p>
               </div>
             </li>
             <li className="flex items-start">
